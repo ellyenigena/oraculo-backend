@@ -198,3 +198,4 @@ CAMADA 4 — Interpretação
 CAMADA 5 — IA narrativa
   contexto emocional, interpretação automática
 ```
+# oraculo-backend
